@@ -201,6 +201,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 - [Menot](https://www.menot.xyz) - Simple expense and finance tracker for multiple currencies, including crypto.
 - [Just Simple Finance](https://www.justsimple.finance) - An easy-to-use personal finance app (iOS and Android).
 - [ezBookkeeping](https://github.com/mayswind/ezbookkeeping) - A lightweight, self-hosted personal finance and bookkeeping app.
+- [KoraKit Lab Calculators](https://lewis4800.github.io/feedgrid-mvp/kits.html#free-tools) - Free browser calculators for debt payoff (snowball vs avalanche), your FIRE number, 1099 quarterly tax, homebuyer cash to close and small-business fees. No signup required.
 
 ## Devices and Wearables
 
